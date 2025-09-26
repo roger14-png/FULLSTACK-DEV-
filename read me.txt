@@ -1,0 +1,11 @@
+# 📚 PLP Bookstore MongoDB Project
+
+## Setup
+1. Install MongoDB or create a free MongoDB Atlas cluster.
+2. Clone this repository.
+3. Open MongoDB Shell (`mongosh`).
+
+## Run
+- Insert data:
+  ```bash
+  load("insert_books.js")

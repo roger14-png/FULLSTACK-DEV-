@@ -1,0 +1,16 @@
+// Switch to database
+use("plp_bookstore")
+
+// Insert sample book documents
+db.books.insertMany([
+  { title: "The Pragmatic Programmer", author: "Andrew Hunt", genre: "Programming", published_year: 1999, price: 45, in_stock: true, pages: 352, publisher: "Addison-Wesley" },
+  { title: "Clean Code", author: "Robert C. Martin", genre: "Programming", published_year: 2008, price: 50, in_stock: true, pages: 464, publisher: "Prentice Hall" },
+  { title: "The Hobbit", author: "J.R.R. Tolkien", genre: "Fantasy", published_year: 1937, price: 25, in_stock: false, pages: 310, publisher: "George Allen & Unwin" },
+  { title: "Atomic Habits", author: "James Clear", genre: "Self-Help", published_year: 2018, price: 30, in_stock: true, pages: 320, publisher: "Avery" },
+  { title: "Deep Work", author: "Cal Newport", genre: "Self-Help", published_year: 2016, price: 28, in_stock: true, pages: 304, publisher: "Grand Central" },
+  { title: "The Great Gatsby", author: "F. Scott Fitzgerald", genre: "Classic", published_year: 1925, price: 15, in_stock: true, pages: 180, publisher: "Scribner" },
+  { title: "1984", author: "George Orwell", genre: "Dystopian", published_year: 1949, price: 20, in_stock: false, pages: 328, publisher: "Secker & Warburg" },
+  { title: "Sapiens", author: "Yuval Noah Harari", genre: "History", published_year: 2011, price: 35, in_stock: true, pages: 498, publisher: "Harper" },
+  { title: "Educated", author: "Tara Westover", genre: "Memoir", published_year: 2018, price: 27, in_stock: true, pages: 334, publisher: "Random House" },
+  { title: "The Alchemist", author: "Paulo Coelho", genre: "Fiction", published_year: 1988, price: 18, in_stock: true, pages: 208, publisher: "HarperOne" }
+])
